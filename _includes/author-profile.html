@@ -15,7 +15,7 @@
   </div>
 
   <div class="author__content">
-    <h3 class="author__name">{{ author.name | escape }}</h3>
+    <h3 class="author__name"><span>{{ author.name | escape }}</span>{% if author.name_cn %}<span class="author__name-cn">{{ author.name_cn | escape }}</span>{% endif %}</h3>
     {% if author.pronouns %}<p class="author__pronouns">{{ author.pronouns }}</p>{% endif %}
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
   </div>
