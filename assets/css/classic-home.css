@@ -186,9 +186,9 @@ a:hover {
 }
 
 .greedy-nav .visible-links {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  width: 100%;
+  width: auto;
   gap: 22px;
   margin: 0;
   padding: 0;
@@ -202,7 +202,7 @@ a:hover {
 
 /* Brand spans sidebar + column gap on desktop so nav links align flush with main column */
 .greedy-nav .visible-links li.masthead__menu-item--lg {
-  margin-right: 0;
+  margin-right: 12px;
   padding-right: 0;
   white-space: nowrap;
   flex-shrink: 0;
@@ -214,6 +214,7 @@ a:hover {
   }
 
   .greedy-nav .visible-links li.masthead__menu-item--lg {
+    margin-right: 0;
     width: calc(var(--sidebar-w) + var(--col-gap) - 26px);
   }
 }
