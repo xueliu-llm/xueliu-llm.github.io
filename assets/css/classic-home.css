@@ -420,34 +420,40 @@ a:hover {
   transition: none;
 }
 
-.sidebar .author__avatar {
-  display: inline-block;
-  width: auto;
-  height: auto;
+.sidebar div.author__avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 154px;
+  height: 154px;
   margin: 0 0 18px;
   padding: 3px;
   border-radius: 50%;
   background: var(--grad-accent);
   box-shadow: 0 6px 22px rgba(58, 111, 133, 0.11);
+  box-sizing: border-box;
   transition: transform 0.38s var(--ease-out), box-shadow 0.38s var(--ease-out);
 }
 
-.sidebar .author__avatar:hover {
+.sidebar div.author__avatar:hover {
   transform: translateY(-2px);
   box-shadow: 0 10px 28px rgba(58, 111, 133, 0.16);
 }
 
-.sidebar .author__avatar img {
+.sidebar div.author__avatar img {
   display: block;
-  width: 148px;
-  height: 148px;
-  max-width: 100%;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
   padding: 0 !important;
   border-radius: 50% !important;
   border: 2.5px solid #ffffff !important;
+  background: none !important;
   object-fit: cover;
   object-position: 50% 85%;
   box-shadow: none !important;
+  box-sizing: border-box;
   transition: none;
 }
 
@@ -1409,13 +1415,10 @@ html.js .reveal-on-scroll.is-visible {
     text-align: center;
   }
 
-  .sidebar .author__avatar {
+  .sidebar div.author__avatar {
+    width: 112px;
+    height: 112px;
     margin: 0 0 12px;
-  }
-
-  .sidebar .author__avatar img {
-    width: 106px;
-    height: 106px;
   }
 
   .sidebar .author__name {
